@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.idea/
+*.pyc
+
+outputs/
+export_copy/
+zip_exports/
+*.zip
+
+*.mp4
+*.pt
